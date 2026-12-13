@@ -40,3 +40,7 @@ Lastly, Just have fun! let the computer do some (a tiny bit) of work.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠙⠻⢶⣤⣄⣀⣀⣀⣀⣠⣤⡶⠟⠋⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠉⠉⠉⠉⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+
+## Source
+
+The full source is in this repo: [`ytmusic.ahk`](ytmusic.ahk) (AutoHotkey). `YTMusicAuto.zip` is the compiled exe — extract and run as above. To run from source you need [AutoHotkey v2](https://www.autohotkey.com/).
